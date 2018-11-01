@@ -12,3 +12,10 @@ add_action( 'scripts', function() {
   <?php echo ob_get_clean();
 });
 ```
+
+Here are the current default actions:
+
+* 'head': this is for adding info in the head tags
+* 'critical-scripts': for adding any critical scripts
+* 'body': the body of the page. 
+* 'scripts': where most of your scripts should be loaded
