@@ -1,0 +1,14 @@
+There are actions built into the backend of the site, similar to those of WordPress. Actions allow for adding callbacks during specific actions. 
+
+When adding a callback, you need to pass the action key, a callback, and (an optional) priority. The lower the number passed, the higher the priority.
+
+Here's an example of adding an action:
+
+```
+add_action( 'scripts', function() {
+  $url = get_site_base_url();
+  ob_start(); ?>
+    <script type="text/javascript" src="<?php echo $url; ?>assets/index.build.js"></script>
+  <?php echo ob_get_clean();
+});
+```
