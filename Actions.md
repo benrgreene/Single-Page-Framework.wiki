@@ -1,4 +1,4 @@
-There are actions built into the backend of the site, similar to those of WordPress. Actions allow for adding callbacks during specific actions. 
+There are actions built into the backend of the site, similar to those of WordPress. Actions allow for adding callbacks during specific actions. Because this is meant to be a SPA framework, these aren't meant to be heavily used, and it's unlikely that there will ever be a plethora of actions. Most of the templating should be done via your frontend framework of choice. 
 
 When adding a callback, you need to pass the action key, a callback, and (an optional) priority. The lower the number passed, the higher the priority.
 
