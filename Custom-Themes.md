@@ -17,4 +17,4 @@ add_action('body', function() {
 
 ### admin.php
 
-While you don't need to have anything in the admin file, you should add it to keep the framework happy. The only action fired is the 'admin_set_defaults' hook.
+While you don't need to have anything in the admin file, you should add it to keep the framework happy. The only action fired is the `admin_set_defaults` hook.
