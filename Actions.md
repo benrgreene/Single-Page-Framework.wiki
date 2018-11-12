@@ -19,3 +19,4 @@ Here are the current default actions:
 * 'critical-scripts': for adding any critical scripts
 * 'body': the body of the page. 
 * 'scripts': where most of your scripts should be loaded
+* 'admin_set_defaults': This is fired in the admin page to allow themes to set theme options defaults and ensure any values that are needed in the DB are there
