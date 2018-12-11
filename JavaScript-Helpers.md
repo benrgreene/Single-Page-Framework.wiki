@@ -23,10 +23,10 @@ promise.then((data) => {
 Shortcodes are always a useful tool. That's why there is a built in tool to process them! Here's the syntax:
 
 ```
-window.theme.processShortcode(content, shortcode, callback);
+let newContent = window.theme.processShortcode(content, shortcode, callback);
 ```
 
-Here's the rundown. That `content` variable is the content you want to parse (say, post content). The `shortcode` variable is your shortcode tag (for the shortcode [my-test][/my-test], the variable equates to 'my-test'). The callback is a function to be called when an instance of the shortcode is found.
+Here's the rundown. That `content` variable is the content you want to parse (say, post content). The `shortcode` variable is your shortcode tag (for the shortcode [my-test][/my-test], the variable equates to 'my-test'). The callback is a function to be called when an instance of the shortcode is found. And, the function returns the content with the shortcodes all parsed out.
 
 Your callback should have one parameter. This is for the shortcode settings - an object with all parameters passed in the shortcode. For example, say we have the shortcode `[my-test date=12/10/2018 id=735][/my-test]`, the settings object will look like the following:
 
